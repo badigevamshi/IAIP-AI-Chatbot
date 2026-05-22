@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CHATBOT</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background-glow glow1"></div>
+<div class="background-glow glow2"></div>
+
+<div class="main-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo-section">
+
+            <div class="logo-icon">✨</div>
+
+            <div>
+
+                <h1>CHATBOT</h1>
+
+                <p>Powered by Advanced AI</p>
+
+            </div>
+
+        </div>
+
+        <button class="new-chat-btn" onclick="newChat()">
+
+            + New Chat
+
+        </button>
+
+        <div class="recent-section">
+
+            <h3>RECENT CHATS</h3>
+
+            <div class="recent-chat active-chat">
+
+                <span>💬</span>
+
+                <div>
+
+                    <h4>Python Coding</h4>
+
+                    <p>2 hours ago</p>
+
+                </div>
+
+            </div>
+
+            <div class="recent-chat">
+
+                <span>💬</span>
+
+                <div>
+
+                    <h4>Machine Learning</h4>
+
+                    <p>Yesterday</p>
+
+                </div>
+
+            </div>
+
+            <div class="recent-chat">
+
+                <span>💬</span>
+
+                <div>
+
+                    <h4>Web Development</h4>
+
+                    <p>2 days ago</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="settings">
+
+            ⚙ Settings
+
+        </div>
+
+    </div>
+
+    <!-- CHAT AREA -->
+
+    <div class="chat-area">
+
+        <div class="top-bar">
+
+            <div class="top-left">
+
+                <div class="mini-logo">
+
+                    🤖
+
+                </div>
+
+                <h2>CHATBOT</h2>
+
+            </div>
+
+            <div class="top-right">
+
+                Online
+
+            </div>
+
+        </div>
+
+        <!-- HERO -->
+
+        <div class="hero-section">
+
+            <div class="hero-icon">
+
+                ✨
+
+            </div>
+
+            <h1>Welcome to CHATBOT</h1>
+
+            <p>Your premium intelligent chatbot assistant</p>
+
+        </div>
+
+        <!-- CARDS -->
+
+        <div class="cards">
+
+            <div class="card" onclick="quickPrompt('Help me write Python code')">
+
+                <div class="card-icon">💻</div>
+
+                <div>
+
+                    <h3>Help me code</h3>
+
+                    <p>Programming support</p>
+
+                </div>
+
+            </div>
+
+            <div class="card" onclick="quickPrompt('Explain machine learning')">
+
+                <div class="card-icon">💡</div>
+
+                <div>
+
+                    <h3>Explain concepts</h3>
+
+                    <p>Learn easily</p>
+
+                </div>
+
+            </div>
+
+            <div class="card" onclick="quickPrompt('Give startup ideas')">
+
+                <div class="card-icon">⚡</div>
+
+                <div>
+
+                    <h3>Brainstorm ideas</h3>
+
+                    <p>Creative solutions</p>
+
+                </div>
+
+            </div>
+
+            <div class="card" onclick="quickPrompt('Answer random questions')">
+
+                <div class="card-icon">✨</div>
+
+                <div>
+
+                    <h3>Ask anything</h3>
+
+                    <p>Get AI responses</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CHATBOX -->
+
+        <div id="chatbox"></div>
+
+        <!-- INPUT -->
+
+        <div class="input-wrapper">
+
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask me anything..."
+                >
+
+                <button onclick="sendMessage()">
+
+                    ➤
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
