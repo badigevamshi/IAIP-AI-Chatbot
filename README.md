@@ -1,21 +1,34 @@
-<<<<<<< HEAD
-# AI Chatbot Project
+# AI Chatbot
 
 ## 📌 Project Overview
 
-This project is a web-based AI Chatbot developed using Python and Flask.
+This project is a premium AI-powered chatbot web application developed using Python and Flask. The chatbot provides interactive real-time conversations through a modern futuristic user interface inspired by AI platforms like ChatGPT.
 
-The chatbot can interact with users and provide automated responses through a simple and attractive web interface.
+---
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home Page](screenshots/image.png)
+
+### Chat Interface
+
+![Chat Interface](screenshots/image2.png)
 
 ---
 
 ## 🚀 Features
 
-- AI chatbot interaction
-- Beautiful UI design
+- AI-powered chatbot responses
+- Modern futuristic UI/UX
+- Responsive web design
 - Real-time messaging
-- Flask backend
-- Responsive interface
+- Beautiful gradient effects
+- Interactive quick prompt cards
+- Chat history interface
+- Auto scroll functionality
+- Enter key support
 
 ---
 
@@ -26,38 +39,24 @@ The chatbot can interact with users and provide automated responses through a si
 - HTML
 - CSS
 - JavaScript
-- NLP basics
+- OpenRouter API
 
 ---
 
-## ▶️ How to Run
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the project
-
-```bash
-python app.py
-```
-
----
-
-## 🌐 Open in Browser
+## 📂 Project Structure
 
 ```text
-http://127.0.0.1:5000
-```
-
----
-
-## 👨‍💻 Author
-
-Vamshi
-=======
-# IAIP-AI-Chatbot
-AI-powered premium chatbot web app built using Flask, HTML, CSS, and JavaScript. Features modern futuristic UI/UX, responsive design, interactive chat interface, glowing gradients, quick prompts, and intelligent chatbot responses inspired by modern AI platforms.
->>>>>>> 9543a4e34e862d6ce95dd06ebcd48d5d96f23e22
+IAIP-AI-Chatbot/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── style.css
+│   └── script.js
+│
+└── screenshots/
